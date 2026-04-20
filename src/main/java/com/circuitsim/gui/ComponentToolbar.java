@@ -14,14 +14,12 @@ import java.awt.event.*;
 public class ComponentToolbar extends JPanel {
 
     private final CircuitCanvas canvas;
-    private final SimulationEngine engine;
 
     private int nextX = 50, nextY = 50;
     private static final int STEP_X = 120, STEP_Y = 100;
 
     public ComponentToolbar(CircuitCanvas canvas, SimulationEngine engine) {
         this.canvas = canvas;
-        this.engine = engine;
         setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
         setBackground(new Color(30, 35, 55));
         setBorder(new EmptyBorder(10, 8, 10, 8));

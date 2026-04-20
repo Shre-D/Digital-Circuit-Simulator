@@ -52,6 +52,10 @@ public class Circuit implements Serializable {
         connections.add(cn);
     }
 
+    public void removeConnection(Connection cn) {
+        connections.remove(cn);
+    }
+
     public void removeConnectionsFor(Component c) {
         List<Integer> nums = new ArrayList<>();
         for (Node n : c.getInputNodes())
